@@ -1,0 +1,4 @@
+v2.0:
+- Signed release build with com.pic4trix.qheal package ID
+- Real-time harmonic Canvas visualizer and mini-player
+- Offline 16-bit stereo WAV export via MediaStore

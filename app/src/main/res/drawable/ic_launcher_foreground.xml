@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Anillo exterior cuántico -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00F5D4"
+        android:strokeWidth="2.8"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z" />
+    <!-- Órbitas elípticas toroidales -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9B5DE5"
+        android:strokeWidth="2.0"
+        android:pathData="M24,54 C24,39 84,39 84,54 C84,69 24,69 24,54 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00F5D4"
+        android:strokeWidth="2.0"
+        android:pathData="M54,24 C69,24 69,84 54,84 C39,84 39,24 54,24 Z" />
+    <!-- Núcleo estelar dorado -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M54,44 L57.2,50.8 L64,54 L57.2,57.2 L54,64 L50.8,57.2 L44,54 L50.8,50.8 Z" />
+</vector>

@@ -1,0 +1,11 @@
+Q-HEAL is a free, open-source, 100% offline soundscape companion for Android built with Kotlin, Jetpack Compose, and the Web Audio API.
+
+It is designed to accompany you with gentle tones and ambient frequencies for calm, focus, reading, rest, and meditation — with no medical claims.
+
+Features:
+- Real-Time Web Audio Synthesis: Dual-frequency sine wave oscillator engine with smooth gain fade-in and live AnalyserNode waveform visualizer.
+- 100 Soundscape Presets: Instant search and filter by frequency (432 Hz, 528 Hz, 7.83 Hz, 963 Hz) or saved local favorites.
+- Offline 16-bit WAV Export: Renders stereo PCM .wav files directly to Downloads/Q-HEAL/ using Android MediaStore.
+- Zero ads, zero trackers, zero network access required, GNU GPLv3.
+
+Disclaimer: Q-HEAL is a sound companion for relaxation and focus. It does not diagnose, treat, or cure any condition.

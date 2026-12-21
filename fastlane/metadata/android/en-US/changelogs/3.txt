@@ -1,0 +1,4 @@
+v2.1:
+- Updated all preset labels and messaging to soundscape accompaniment (calm, focus, rest)
+- Removed legacy disease names and healing phrasing; added clear non-medical disclaimer
+- Maintained signed release build (com.pic4trix.qheal)
